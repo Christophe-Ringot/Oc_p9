@@ -167,7 +167,7 @@ VS Code avec l'extension
 [Marp](https://marketplace.visualstudio.com/items?itemName=marp-team.marp-vscode) :
 
 ```bash
-git clone https://github.com/Christophe-Ringot/Oc_p9.git
+git clone https://github.com/Christophe-Ringot/OC_P9_Cadrage_Recommandation_Mode.git
 ```
 
 Le thème graphique d'origine n'est pas inclus : l'apparence sera celle par défaut de
